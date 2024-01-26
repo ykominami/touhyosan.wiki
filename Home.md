@@ -10,3 +10,7 @@ bodyがビューファイルの内容で置き換わる。
 #redirect_toでリダイレクトさせた場合
 例ダイレクト先でも、turbo stream requestとして扱われる。
 画面全体を書き換えたい場合は、*.html.*ビューファイルでびょうがする必要がある。
+
+#ActiveRecord
+##validation
+ validates :accepted, include: { in: [true, false] }
