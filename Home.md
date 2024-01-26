@@ -13,5 +13,6 @@ bodyがビューファイルの内容で置き換わる。
 
 #ActiveRecord
 ##validation
- validates :accepted, include: { in: [true, false] }
+ validates :accepted, inclusion: { in: [true, false] }
+
 [【Rails】modelでboolean型の値をvalidationしたい。【ActiveRecord】 \#Rails \- Qiita](https://qiita.com/mktakuya/items/a13c2175f0f0d9871038)
